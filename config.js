@@ -5,6 +5,7 @@ export default {
   ],
   alwaysAddBlocks: [],
   addStyle: [
+    'src/styles/percoicons.scss',
     'src/styles/tailwind.scss',
     'src/styles/variables.scss',
     'src/styles/mixins.scss',
